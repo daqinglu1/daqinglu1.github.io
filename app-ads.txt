@@ -1,1 +1,2 @@
 facebook.com, 1252229897109416, DIRECT, c3e20eee3f780d68
+chartboost.com, 6982ea73d1250a0587be7030, DIRECT
